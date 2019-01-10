@@ -41,6 +41,18 @@ Year In Pixels API Reference
 }
 ```
 
+
+# 2. Create Calendar
+
+* End Point: `GET /home/create`
+* Parameters
+ * title: Title of the calendar,
+ * year: Year of the calendar (default: current year)
+* Response: Calendar Object
+```javascript
+// Calendar Object
+{
+
 # 1. Anonymous Editing
 
 * YIP supports anonymous editing
