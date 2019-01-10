@@ -10,7 +10,7 @@ Year In Pixels API Reference
 
 * End Point: `GET /api/calendars/{calendar-id}`
 * Parameters
- * {calendar-id}: ID of the calendar to get data
+  - {calendar-id}: ID of the calendar to get data
 * Response: Calendar Object
 ```javascript
 // Calendar Object
@@ -46,14 +46,23 @@ Year In Pixels API Reference
 
 * End Point: `GET /home/create`
 * Parameters
- * title: Title of the calendar,
- * year: Year of the calendar (default: current year)
-* Response: Calendar Object
+  - title: Title of the calendar,
+  - year: Year of the calendar (default: current year)
+* Response: HTTP 201 Created
 ```javascript
-// Calendar Object
 {
+  "id": String, // ID of the created calendar
+}
+```
+* Note: This api sets a cookie named `deviceId` and the created calendar has identical value of `deviceId` in `ownerDeviceId` field. This `deviceId` is used for authorization of *Anonymous Editing*
 
-# 1. Anonymous Editing
+# 3. Anonymous Editing - Selecting an Option
 
-* YIP supports anonymous editing
-* 
+* End Point: `POST /api/calendars/{calendarId}/{month}/{day}/option`
+* Parameters
+  - {calendarId}: ID of the calendar for edit
+  - {month}: Month of the date to set option value
+  - {day}: Day of the date to set option value
+  - optionId: Index of the selected option which is listed in the Calendar Object
+* Response
+`{}`
