@@ -12,7 +12,7 @@ Year In Pixels API Reference
 * Parameters
  * {calendar-id}: ID of the calendar to get data
 * Response: Calendar Object
-```json
+```javascript
 // Calendar Object
 {
   "id": String, // ID of calendar
